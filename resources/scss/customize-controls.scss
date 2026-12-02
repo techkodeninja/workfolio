@@ -1,0 +1,43 @@
+////
+/// Customize controls stylesheet: the Layout picker.
+///
+/// @group  Styles
+/// @author Benjamin Lu <benlumia007@gmail.com>
+/// @link   https://luthemes.com/portfolio/workfolio
+////
+
+.customize-control-backdrop-radio-image {
+
+	.radio-image {
+		cursor: pointer;
+		display: inline-block;
+		margin: 0 8px 8px 0;
+	}
+
+	// Hidden visually rather than with display: none, so a layout can be chosen with the keyboard.
+	input[type="radio"] {
+		opacity: 0;
+		position: absolute;
+	}
+
+	// The layout images show at their own size (45×36). The border sits outside the image,
+	// so it doesn't shrink it.
+	img {
+		border: 3px solid transparent;
+		box-sizing: content-box;
+		display: block;
+	}
+
+	img:hover {
+		border-color: #cccccc;
+	}
+
+	input:checked ~ img {
+		border-color: #2271b1;
+	}
+
+	input:focus-visible ~ img {
+		outline: 2px solid #2271b1;
+		outline-offset: 2px;
+	}
+}

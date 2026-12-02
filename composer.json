@@ -1,0 +1,55 @@
+{
+    "name": "backdrop-dev/workfolio",
+    "type": "classicpress-theme",
+    "description": "A portfolio theme for my personal site, built on the Backdrop framework 2.0.",
+    "keywords": [
+        "classicpress",
+        "theme"
+    ],
+    "homepage": "https://luthemes.com/portfolio/workfolio",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Benjamin Lu",
+            "email": "benlumia007@gmail.com",
+            "homepage": "https://luthemes.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Workfolio\\": "app"
+        }
+    },
+    "require": {
+        "php": ">=7.4",
+        "backdrop-dev/framework": "^2.0",
+        "backdrop-dev/attr": "^1.0",
+        "backdrop-dev/customize": "^1.0.4",
+        "backdrop-dev/fonts": "^1.0.2",
+        "backdrop-dev/languages": "^1.0.2",
+        "backdrop-dev/pagination": "^1.0",
+        "backdrop-dev/template-hierarchy": "^1.0",
+        "backdrop-dev/theme": "^1.0.7",
+        "backdrop-dev/tools": "^1.0.1",
+        "backdrop-dev/view": "^1.0.3",
+        "techkodeninja/chassis": "^0.2.0"
+    },
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "*",
+        "wp-coding-standards/wpcs": "^3.4.1",
+        "php-parallel-lint/php-parallel-lint": "*"
+    },
+    "scripts": {
+        "lint:cpcs": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcs .",
+        "lint:php": "@php ./vendor/bin/parallel-lint --exclude .git --exclude vendor .",
+        "rename": "@php bin/rename.php"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts-descriptions": {
+        "rename": "Rename the theme using themerename.json. Add -- --dry-run to preview."
+    }
+}

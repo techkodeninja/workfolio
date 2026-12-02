@@ -1,0 +1,24 @@
+{
+    "from": {
+        "Author": "Benjamin Lu",
+        "AuthorEmail": "benlumia007@gmail.com",
+        "AuthorUri": "https://luthemes.com",
+        "Description": "A portfolio theme for my personal site, built on the Backdrop framework 2.0.",
+        "Name": "Workfolio",
+        "Namespace": "Workfolio",
+        "Slug": "workfolio",
+        "Uri": "https://luthemes.com/portfolio/workfolio",
+        "Year": "2026"
+    },
+    "to": {
+        "Author": "Benjamin Lu",
+        "AuthorEmail": "benlumia007@gmail.com",
+        "AuthorUri": "https://luthemes.com",
+        "Description": "A portfolio theme for my personal site, built on the Backdrop framework 2.0.",
+        "Name": "Workfolio",
+        "Namespace": "Workfolio",
+        "Slug": "workfolio",
+        "Uri": "https://luthemes.com/portfolio/workfolio",
+        "Year": "2026"
+    }
+}

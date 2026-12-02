@@ -1,0 +1,25 @@
+/*!
+ * Theme Name:   Workfolio
+ * Theme URI:    https://luthemes.com/portfolio/workfolio
+ * Description:  A portfolio theme for my personal site, built on the Backdrop framework 2.0.
+ * Author:       Benjamin Lu
+ * Author URI:   https://luthemes.com
+ * License:      GNU General Public License v2.0 or later
+ * License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+ * Tags:         blog, one-column, two-columns, left-sidebar, right-sidebar, custom-menu, featured-images, footer-widgets, threaded-comments, translation-ready
+ * Requires CP:  2.0
+ * Requires PHP: 7.4
+ * Version:      0.0.1
+ * Text Domain:  workfolio
+ * Domain Path:  /public/lang
+ */
+
+/* ----------------------------------------------------------------------------------
+ * Danger Zone
+ * ----------------------------------------------------------------------------------
+ * Please refrain from making direct modifications to this file or any files within
+ * the theme. Doing so will result in the loss of all modifications when the theme
+ * is updated. Instead, we recommend using a child theme based on this theme to ensure
+ * that all of your modifications are saved and carried forward during theme updates.
+ * When you activate this theme, its styles will be automatically loaded for you.
+ */
