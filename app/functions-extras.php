@@ -25,15 +25,15 @@ add_filter( 'backdrop/template/path', function() {
 /**
  * Enqueues theme fonts.
  *
- * No fonts are enqueued by default: Chassis uses a system font stack, so
- * the bundled fonts would only add a stylesheet nobody uses. When the
- * theme sets a font in `chassis.json`, enqueue just that font here with
- * `Backdrop\Fonts\enqueue( 'font-slug' )`.
+ * The fonts are set in `chassis.json` (Fira Sans for headings, Merriweather
+ * for body text) and loaded locally from the fonts package, so enqueue just
+ * those two here with `Backdrop\Fonts\enqueue( 'font-slug' )`.
  *
  * @since  0.0.1
  * @access public
  * @return void
  */
 add_action( 'wp_enqueue_scripts', function() {
-	// No fonts to enqueue until the theme sets one in `chassis.json`.
+	\Backdrop\Fonts\enqueue( 'fira-sans' );
+	\Backdrop\Fonts\enqueue( 'merriweather' );
 } );

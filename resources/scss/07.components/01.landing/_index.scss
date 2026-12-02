@@ -1,0 +1,109 @@
+////
+/// Landing page template styles.
+///
+/// The grids, cards and section headers come from Chassis. This only covers
+/// what Chassis doesn't: the space between the landing sections, and the
+/// portfolio item (screenshot, title, type label).
+///
+/// @group  Styles
+/// @author Benjamin Lu <benlumia007@gmail.com>
+/// @link   https://luthemes.com/portfolio/workfolio
+////
+
+.landing {
+	&__section {
+		margin-top: var( --space-xl );
+	}
+}
+
+/// Hero: the page title and intro over the header image, full width, white
+/// centered text. Without an image it stays dark on the header background.
+.landing-hero {
+	background-color: var( --color-header-background );
+	background-position: center;
+	background-size: cover;
+	color: var( --color-header-text );
+	padding: var( --space-xl ) var( --space-l );
+	text-align: center;
+
+	&__title,
+	&__intro p {
+		color: inherit;
+	}
+
+	&__intro {
+		margin-inline: auto;
+		max-width: 60ch;
+	}
+}
+
+/// Flagship theme: screenshot and content side by side on a muted section.
+.landing-flagship {
+	padding-bottom: var( --space-xl );
+	padding-top: var( --space-xl );
+
+	&__thumbnail img {
+		display: block;
+		height: auto;
+		width: 100%;
+	}
+
+	&__type {
+		display: block;
+		opacity: 0.85;
+	}
+
+	&__actions {
+		margin-top: var( --space-l );
+	}
+}
+
+/// Portfolio item: the screenshot with the caption as a dark bar overlaid
+/// at the bottom of it, like luthemes.com — white centered title and type.
+.landing-portfolio {
+	&__item {
+		position: relative;
+	}
+
+	&__item img {
+		display: block;
+		height: auto;
+		width: 100%;
+	}
+
+	&__caption {
+		background-color: #000c;
+		bottom: 0;
+		box-sizing: border-box;
+		color: #fff;
+		left: 0;
+		padding: var( --space-s );
+		position: absolute;
+		text-align: center;
+		width: 100%;
+	}
+
+	&__title {
+		color: #fff;
+		margin: 0;
+
+		a {
+			color: #fff;
+			text-decoration: none;
+		}
+	}
+
+	&__type {
+		display: block;
+	}
+}
+
+.landing-posts {
+	&__date {
+		opacity: 0.85;
+	}
+
+	&__more {
+		margin-top: var( --space-l );
+	}
+}

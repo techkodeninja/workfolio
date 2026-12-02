@@ -36,6 +36,7 @@ $theme = function_exists( 'Backdrop\booted' ) && Backdrop\booted() ? Backdrop\ap
 # and booting the package's provider too would boot it twice.
 $theme->provider( Backdrop\Attr\Provider::class );
 $theme->provider( Backdrop\Template\Hierarchy\Provider::class );
+$theme->provider( Backdrop\Template\Manager\Provider::class );
 $theme->provider( Backdrop\View\Provider::class );
 $theme->provider( Backdrop\Pagination\Provider::class );
 $theme->provider( Backdrop\Languages\Provider::class );

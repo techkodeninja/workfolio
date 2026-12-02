@@ -2,13 +2,20 @@
 	"$schema": "https://raw.githubusercontent.com/techkodeninja/chassis/develop/schemas/chassis.schema.json",
 	"settings": {
 		"palette": {},
-		"font": {},
+		"font": {
+			"body": "\"Merriweather\", serif",
+			"heading": "\"Fira Sans\", sans-serif"
+		},
 		"layout": {}
 	},
 	"styles": {
 		"color": {},
 		"elements": {},
-		"header": {},
+		"header": {
+			"spacing": {
+				"padding": "s"
+			}
+		},
 		"primary-menu": {},
 		"menu-button": {},
 		"content": {},

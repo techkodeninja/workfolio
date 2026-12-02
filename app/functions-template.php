@@ -126,3 +126,23 @@ function display_sidebar() {
 		] );
 	}
 }
+
+/**
+ * Registers the Landing page template.
+ *
+ * The template file lives in the views folder; the template manager adds it
+ * to the Template dropdown for pages. The hierarchy already uses a page's
+ * assigned template first.
+ *
+ * @since  0.0.1
+ * @access public
+ * @param  \Backdrop\Template\Manager\Templates $templates  Templates collection.
+ * @return void
+ */
+add_action( 'backdrop/templates/register', function( $templates ) {
+
+	$templates->add( 'landing.php', [
+		'label'      => __( 'Landing', 'workfolio' ),
+		'post_types' => [ 'page' ],
+	] );
+} );

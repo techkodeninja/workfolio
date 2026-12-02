@@ -68,6 +68,62 @@ add_filter( 'backdrop/view/content/data', function( $data ) {
 } );
 
 /**
+ * Shows the portfolio archive full width, like luthemes.com/portfolio:
+ * no sidebar, so the theme grid gets the whole container.
+ *
+ * @since  0.0.1
+ * @access public
+ * @param  string $layout The layout.
+ * @return string
+ */
+add_filter( 'workfolio/layout', function( $layout ) {
+
+	if ( is_post_type_archive( 'backdrop-portfolio' ) ) {
+		return 'no-sidebar';
+	}
+
+	return $layout;
+} );
+
+/**
+ * Shows nine portfolio items per archive page, like luthemes.com.
+ *
+ * @since  0.0.1
+ * @access public
+ * @param  \WP_Query $query The query.
+ * @return void
+ */
+add_action( 'pre_get_posts', function( $query ) {
+
+	if ( is_admin() || ! $query->is_main_query() || ! $query->is_post_type_archive( 'backdrop-portfolio' ) ) {
+		return;
+	}
+
+	$query->set( 'posts_per_page', 9 );
+} );
+
+/**
+ * Calls the portfolio archive "Themes", like luthemes.com.
+ *
+ * This is the filter the document title runs through (get_the_archive_title
+ * calls it too), so the browser tab reads "Themes" instead of "Portfolios".
+ *
+ * @since  0.0.1
+ * @access public
+ * @param  string $title     The archive title.
+ * @param  string $post_type The post type.
+ * @return string
+ */
+add_filter( 'post_type_archive_title', function( $title, $post_type ) {
+
+	if ( 'backdrop-portfolio' === $post_type ) {
+		return esc_html__( 'Themes', 'workfolio' );
+	}
+
+	return $title;
+}, 10, 2 );
+
+/**
  * Shows social menu links as icons, with the title kept for screen readers.
  *
  * Looks in `public/svg/social-icons/` for an icon named after the link's site

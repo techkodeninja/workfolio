@@ -29,6 +29,7 @@
         "backdrop-dev/languages": "^1.0.2",
         "backdrop-dev/pagination": "^1.0",
         "backdrop-dev/template-hierarchy": "^1.0",
+        "backdrop-dev/template-manager": "^1.0",
         "backdrop-dev/theme": "^1.0.7",
         "backdrop-dev/tools": "^1.0.1",
         "backdrop-dev/view": "^1.0.3",
